@@ -45,7 +45,7 @@ export const artists = [
     imageUrl: 'https://www.rollingstone.com/wp-content/uploads/2018/10/Ella-Mai-Press-Photo-Jonathan-Mannion-2018.jpg',
     alt: 'Ella Mai',
     spotifyLink: 'https://open.spotify.com/artist/7HkdQ0gt53LP4zmHsL0nap?si=mjIpyop3QwSCrmiQFZ-c8A',
-    description: 'Ella Mai Howell was born on November 3, 1994, in London and was discovered by DJ Mustard after posting singing clips on Instagram. She skyrocketed to fame with her 5x-platinum single "Bood Up," which won a Grammy for Best R&B Song. Her music is often noted for its throwback 90s feel combined with a distinctively British-meets-American R&B sensibility Edwin Breaux, known professionally as Frank Ocean, is an American singer, songwriter, and rapper. His introspective lyrics, unconventional musical style, and wide vocal range have earned him widespread critical acclaim. His albums "Channel Orange" and "Blonde" are considered modern classics, showcasing his innovative approach to R&B and soul music.',
+    description: 'Ella Mai Howell was born on November 3, 1994, in London and was discovered by DJ Mustard after posting singing clips on Instagram. She skyrocketed to fame with her 5x-platinum single "Bood Up," which won a Grammy for Best R&B Song. Her music is often noted for its throwback 90s feel combined with a distinctively British-meets-American R&B sensibility.',
   },
   {
     id: 7,
